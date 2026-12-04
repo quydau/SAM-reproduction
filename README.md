@@ -1,9 +1,10 @@
 # Tái lập SAM bằng PyTorch
 
-Repo so sánh SGD và Sharpness-Aware Minimization (SAM) trên hai nhóm thí nghiệm:
+Repo so sánh SGD và Sharpness-Aware Minimization (SAM) trên ba nhóm thí nghiệm:
 
 - Huấn luyện từ đầu WRN-16-8 trên CIFAR-10 và CIFAR-100.
 - Fine-tune EfficientNet-B0 trên FGVC Aircraft, Flowers102, Oxford-IIIT Pet và Stanford Cars.
+- Học với nhãn nhiễu: huấn luyện ResNet-32 trên CIFAR-10 có nhãn nhiễu, với SGD, SAM và Bootstrap + SAM.
 
 Mỗi YAML ghi dataset, mô hình, seed mặc định và hyperparameter. Optimizer, seed và augmentation được chọn khi chạy lệnh. Kết quả được ghi dưới `outputs/`.
 
